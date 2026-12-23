@@ -41,6 +41,6 @@
   "description": "A local-first voice assistant for the browser: bring your own LLM, speech-to-text and text-to-speech.",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/AI-07223/open-voice-agent.git"
+    "url": "git+https://github.com/zaid-quraishi/open-voice-agent.git"
   }
 }

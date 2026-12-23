@@ -11,8 +11,12 @@ function dataDir(): string {
 const RECENT_WINDOW = 12;
 const SUMMARIZE_AFTER = 16;
 
-function now() {
-  return Date.now();
+let lastTime = 0;
+
+// Never returns the same time twice, so two saves in one millisecond still sort in order.
+function now(): number {
+  lastTime = Math.max(Date.now(), lastTime + 1);
+  return lastTime;
 }
 
 async function ensureDataDir() {

@@ -1,6 +1,6 @@
 # Open Voice Agent
 
-[![CI](https://github.com/AI-07223/open-voice-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/AI-07223/open-voice-agent/actions/workflows/ci.yml)
+[![CI](https://github.com/zaid-quraishi/open-voice-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/zaid-quraishi/open-voice-agent/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 Open source under the [MIT license](LICENSE). **There is no hosted demo and no shared API key**: you run it yourself with your own local models or your own provider key. Keys are read from your local `.env.local` or the Settings panel and are never committed (`.env*`, `data/` and build output are git-ignored).
